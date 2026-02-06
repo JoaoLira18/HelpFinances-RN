@@ -79,7 +79,7 @@ export function CategorySelect({
                 }}
             />
 
-            <Footer style={{ paddingBottom: insets.bottom }}>
+            <Footer style={{ paddingBottom: insets.bottom + 15 }}>
                 <Button
                     title="Selecionar"
                     onPress={closeSelectCategory}
